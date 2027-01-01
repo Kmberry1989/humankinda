@@ -1,10 +1,11 @@
 # humankinda
 
-A cozy Sims-style builder game — React + Three.js r171. Build walls, floors, doors and
-windows, furnish rooms, create Sims, adopt pets, and play in Live mode.
-Lots: Home, Restaurant, Mall, Park, Vet.
+An open-ended life and building sandbox. Build and furnish homes, create Sims,
+care for pets, grow relationships, explore community lots, and take optional
+goals at your own pace. Built with React + Three.js r171.
+Lots: Home, Restaurant, Mall, Park, Vet, Community Commons.
 
-Play it: https://kmberry1989.github.io/plumbob/
+Play it: https://kmberry1989.github.io/humankinda/
 
 ## Files
 
