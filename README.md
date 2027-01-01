@@ -1,16 +1,26 @@
-# Plumbob
+# humankinda
 
-Sims-style builder game — React + Three.js r171. Build walls, floors, doors and
+A cozy Sims-style builder game — React + Three.js r171. Build walls, floors, doors and
 windows, furnish rooms, create Sims, adopt pets, and play in Live mode.
 Lots: Home, Restaurant, Mall, Park, Vet.
 
-Play it: https://kmberry1989.github.io/plumbob/
+Play it: https://kmberry1989.github.io/humankinda/
 
 ## Files
 
 - `index.html` — the playable game (single self-contained file)
 - `plumbob-v54-original.html` — the v54 export this was built from, untouched
-- `PLAN.md` — what was fixed in v55 and the build-on plan
+- `PLAN.md` — patch history and build-on plan
+
+## v63 guided start + Live needs
+
+An always-available **Getting started** button opens a skippable three-step
+guide for Build, Furnish, and Live. It stays closed on startup to preserve the
+quiet start. In Live mode, a household needs card shows Hunger, Energy, Fun,
+Social, and Hygiene and calls out when a need improves.
+
+Needs, game time, and current lot now travel with named saves, autosaves, and
+JSON exports. Older saves load with default needs for their household.
 
 ## v62 paw beside the sidebar (2026-11-28)
 

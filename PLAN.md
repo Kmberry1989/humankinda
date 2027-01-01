@@ -1,9 +1,7 @@
-# Plumbob — build-on plan
+# humankinda — build-on plan
 
-Source: the user's pasted export (Plumbob, Sims-style builder, React + Three.js r171,
-v54-patched, patches v52–v57 appended as classic scripts on top of the minified bundle).
-Working copy: `~/workspace/plumbob/plumbob-v55-fixed.html`
-Original (untouched): `~/workspace/user/files/Pasted_text.txt`
+Source: humankinda, Sims-style builder, React + Three.js r171, with the v62
+single-file build and classic patch scripts.
 
 ## v55 fixes (applied 2026-11-28, in the working copy only)
 
@@ -29,32 +27,32 @@ Original (untouched): `~/workspace/user/files/Pasted_text.txt`
 
 ## How to keep building on this (do NOT rewrite from scratch)
 
-- The game is a minified React bundle + appended patch scripts. Edit by
-  surgical string replacement on unique anchors (each anchor verified to
-  occur exactly once), never by hand-editing minified code blind.
-- New features go in a NEW patch script (`hk-v58-patch`, etc.) appended before
-  `</body>`, in the v52–v57 style — that keeps the bundle intact and the
-  change reviewable. Only touch the bundle for default-lot data (walls,
-  objects, Sims, pets, money).
+- The game is a minified React bundle + appended patch scripts. Edit the bundle
+  only with targeted, count-checked string changes when a feature needs access
+  to React state; put UI and behavior in a new script before `</body>`.
+- Keep changes reviewable and preserve the v54 source export. Avoid rewriting
+  the minified bundle or changing the established economy without direction.
 - After every change: upload, open live in a browser, check the Rooms panel,
   pet count, and footer wall/object counts. A served file is not proof —
   the live interaction is.
 
-## Next steps, in order (pick one per round)
+## v63 guided start + Live needs
 
-1. **Permanent home** — the remote-storage link expires (Nov 30, 2026 ~02:26 EST).
-   Put the file in a repo + GitHub Pages, or a Muse web artifact, so the link
-   stops expiring. Keep `Pasted_text.txt` as the v54 original.
-2. **Live-mode door test** — Sims walk through the new door in Live mode;
+- A quiet, always-available Getting started button opens a skippable Build →
+  Furnish → Live guide. Its completion state is stored separately from game
+  saves.
+- Live mode shows household needs and feedback when a need improves.
+- Needs, game time, and current lot are included in named saves, autosaves,
+  and JSON exports. Older data gets standard needs defaults on load.
+- The Live slice stays on Home; preset-lot travel remains separate work.
+
+## Follow-up ideas
+
+1. **Live-mode door test** — Sims walk through the new door in Live mode;
    confirm no "Blocked doorway!" flag and the navmesh count changes.
-3. **Save/Load round-trip** — Save exports JSON (walls/objects/pets/money);
-   confirm the door + 14 objects + 2 pets survive a Load, and that the
-   pet panel still says 2 after a Load (it re-seeds only when `hkPets` is empty).
-4. **Second room** — split Room 1 with an interior wall + door into
+2. **Second room** — split Room 1 with an interior wall + door into
    bedroom / living room; rooms then get separate moodlets.
-5. **Create Sim + Live needs** — Sims currently idle; wire Live-mode needs
-   (hunger → fridge/dining table, fun → TV, energy → bed) to the new furniture.
-6. **Lots** — Restaurant / Mall / Park / Vet lots exist as presets; make the
+3. **Lots** — Restaurant / Mall / Park / Vet lots exist as presets; make the
    Map travel actually switch the lot instead of only the Home lot being live.
 
 ## Known quirks (do not "fix" without Kyle's tap)
