@@ -26,6 +26,15 @@ saves remain loadable.
 
 Open **🌱 Life & goals** in the top bar to get started.
 
+## v65 connected sandbox and source build
+
+Relationship, pet-care, room-purpose, destination, optional-goal, and build
+history systems now live in readable modules under `src/`. Browser saves use a
+version 3 expansion format and migrate the previous v64 sidecar automatically.
+The static Pages root loads the generated `assets/humankinda.js` bundle.
+
+For local development, run `npm ci`, `npm run build`, and `npm test`.
+
 ## v63 guided start + Live needs
 
 An always-available **Getting started** button opens a skippable three-step

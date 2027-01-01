@@ -60,6 +60,21 @@ single-file build and classic patch scripts.
 - Travel saves the current lot state. The expansion data uses a v2 envelope
   included in named saves, autosaves, and JSON exports; legacy saves still load.
 
+## v65 connected sandbox release (implemented)
+
+- Extracted the expansion into source modules for save migration, relationships,
+  pet care, goals, room evaluation, build history, and the sandbox UI. Vite
+  builds a static bundle to `assets/` for the existing GitHub Pages root.
+- Added a v3 expansion format that migrates v64 relationships, pet meters,
+  daily goals, room labels, and lot data while retaining the existing local
+  save keys and JSON import/export path.
+- Social interactions now update needs and relationship milestones. Pet care
+  meters respond to care actions and elapsed in-game time. Room purposes gate
+  room activities on furniture. Each destination has its own activity, and
+  optional goals rotate by in-game day and retain unclaimed rewards.
+- Added lot undo/redo history and tests for migrations, progression, room use,
+  goals, pet care, and build history.
+
 ## Follow-up ideas
 
 1. Add more family relationship types and shared household milestones.

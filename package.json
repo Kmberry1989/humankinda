@@ -1,0 +1,12 @@
+{
+  "name": "humankinda",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "vite": "^6.4.1"
+  }
+}
