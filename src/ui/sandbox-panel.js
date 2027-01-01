@@ -112,7 +112,7 @@ export function createSandboxPanel({ getSave, setSave, onSave, history }) {
   function renderGoals(save) {
     const goals = save.goals;
     if (!goals.active) return `<article class="hk65-card"><strong>Optional goals for today</strong><p>Try social time, pet care, an outing, and using a purposeful room. Each finished goal pays $50 when claimed.</p>${btn("Start today’s goals", "goals:start")}</article>`;
-    const items = [...goals.items, ...goals.history.filter((item) => item.done && !goals.claimed.includes(item.id)).slice(-4)];
+    const items = [...goals.items, ...goals.history.filter((item) => item.done && !goals.claimed.includes(item.id))];
     return `<p class="hk65-muted">Day ${goals.day} · Optional goals · Unclaimed completed goals stay available.</p>` + items.map((goal) => `<article class="hk65-card"><strong>${goal.done ? "✅" : "🌟"} ${escapeHtml(goal.label)}</strong><div class="hk65-actions">${goal.done ? btn(goals.claimed.includes(goal.id) ? "Reward claimed" : "Claim $" + goal.reward, `goal:claim:${escapeHtml(goal.id)}`, goals.claimed.includes(goal.id) ? "disabled" : "") : `<span class="hk65-muted">Make progress during normal play</span>`}</div></article>`).join("");
   }
 

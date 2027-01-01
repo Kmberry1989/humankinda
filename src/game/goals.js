@@ -7,7 +7,7 @@ const definitions = [
 
 export function startDailyGoals(save, day) {
   if (save.goals.active && save.goals.day === day) return save;
-  const history = [...save.goals.history, ...(save.goals.items || [])].slice(-40);
+  const history = [...save.goals.history, ...(save.goals.items || [])].filter((goal) => !save.goals.claimed.includes(goal.id));
   const rotation = Math.abs(day || 1) % definitions.length;
   const todays = [0, 1, 2].map((offset) => {
     const definition = definitions[(rotation + offset) % definitions.length];

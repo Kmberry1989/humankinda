@@ -68,6 +68,15 @@ test("daily goals are optional, track events, and pay only once", () => {
   assert.equal(claimGoal(firstClaim.save, complete.id).reward, 0);
 });
 
+test("completed unclaimed goals remain available after the daily reset", () => {
+  let save = startDailyGoals(normalizeSave(), 1);
+  save = markGoalEvent(save, save.goals.items[0].event);
+  const goal = save.goals.items[0];
+  save = startDailyGoals(save, 2);
+  assert.ok(save.goals.history.some((item) => item.id === goal.id && item.done));
+  assert.equal(claimGoal(save, goal.id).reward, 50);
+});
+
 test("room evaluation detects furniture inside a room and usable purpose", () => {
   const room = { polygon: [{ x: 0, z: 0 }, { x: 4, z: 0 }, { x: 4, z: 4 }, { x: 0, z: 4 }], areaSqft: 172 };
   assert.equal(pointInPolygon({ x: 2, z: 2 }, room.polygon), true);
