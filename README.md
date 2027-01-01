@@ -4,7 +4,7 @@ A cozy Sims-style builder game — React + Three.js r171. Build walls, floors, d
 windows, furnish rooms, create Sims, adopt pets, and play in Live mode.
 Lots: Home, Restaurant, Mall, Park, Vet.
 
-Play it: https://kmberry1989.github.io/humankinda/
+Play it: https://kmberry1989.github.io/plumbob/
 
 ## Files
 
