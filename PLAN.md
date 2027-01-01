@@ -169,3 +169,10 @@ rows on desktop. v62 measures the sidebar's real right edge and puts the paw
 20px to its right when the sidebar is visible, left:20px when it is not, and
 moves the Pet Collection panel with the button so they stay together.
 Re-checked on a timer and on resize.
+
+## v66 — A gentler first session
+
+- Add a branded splash screen with a generated house and leaf mark.
+- Offer a three-step, skippable walkthrough alongside direct free play and saved game continuation.
+- Reopen the menu from the game header and pause the simulation while the menu is open.
+- Reduce persistent instruction copy in build and room panels.

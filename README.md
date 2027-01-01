@@ -91,3 +91,7 @@ New features go in a new patch script (`hk-v58-patch`, …) appended before
 `</body>`, in the v52–v57 style — don't rewrite the minified bundle.
 Only touch the bundle for default-lot data (walls, objects, Sims, pets).
 See `PLAN.md` for the next steps.
+
+### A gentler start
+
+New sessions open on a compact humankinda splash screen. Choose **Show me around** for three skippable tips, **Explore freely** to jump straight in, or **Continue your life** when a save is available. The home icon in the game header reopens the menu. The generated house and leaf mark lives at `assets/humankinda-mark.png`.

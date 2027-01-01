@@ -4,6 +4,7 @@ import { startDailyGoals } from "./game/goals.js";
 import { normalizeSave, readSave, writeSave } from "./game/save.js";
 import { createSandboxPanel } from "./ui/sandbox-panel.js";
 import { installStyles } from "./ui/styles.js";
+import { createStartMenu } from "./ui/start-menu.js";
 
 let save = readSave();
 let lastGameMinute = null;
@@ -43,6 +44,8 @@ function persist() {
   }
 }
 
+const startMenu = createStartMenu();
+
 const panel = createSandboxPanel({
   getSave: () => save,
   setSave: (next) => { save = normalizeSave(next); window.hkExpansion = save; },
@@ -71,7 +74,7 @@ function tick() {
   if (!g) return false;
   window.hkLoadExpansion = restore;
   window.hkExpansion = save;
-  if (!mounted) { panel.mount(); mounted = true; }
+  if (!mounted) { panel.mount(); startMenu.mount(); mounted = true; }
   const now = gameMinute(g);
   const petCare = { ...save.petCare };
   for (const pet of g.pets || []) {
