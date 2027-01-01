@@ -12,6 +12,19 @@ Play it: https://kmberry1989.github.io/plumbob/
 - `plumbob-v54-original.html` — the v54 export this was built from, untouched
 - `PLAN.md` — patch history and build-on plan
 
+## v64 open sandbox expansion
+
+The **Life & goals** panel adds friendship, family bonds, and adult romance
+progression; hands-on pet feeding, play, brushing, and vet care; and optional
+daily goals that award $50 when claimed. Goals are opt-in, and the sandbox has
+no required ending. The Places & rooms tab adds Community Commons and lets you
+label household rooms by purpose. Community Commons includes a Community
+Organizer career. Travelled lots and expansion progress persist, and named
+saves, autosaves, and JSON files carry the v2 expansion schema while older
+saves remain loadable.
+
+Open **🌱 Life & goals** in the top bar to get started.
+
 ## v63 guided start + Live needs
 
 An always-available **Getting started** button opens a skippable three-step

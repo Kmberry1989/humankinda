@@ -46,14 +46,27 @@ single-file build and classic patch scripts.
   and JSON exports. Older data gets standard needs defaults on load.
 - The Live slice stays on Home; preset-lot travel remains separate work.
 
+## v64 open sandbox expansion (implemented)
+
+- Added an optional **Life & goals** panel with friendship progression,
+  family bonds, and adult romance progression. Relationship progress persists.
+- Added pet feeding, play, brushing, and paid vet checkups with saved care
+  meters for happiness, health, and cleanliness.
+- Added optional daily goals for socializing, pet care, and travel. Each
+  completed goal can be claimed once for $50. No goals are required to keep
+  playing.
+- Added room-purpose labels and a Community Commons destination with a
+  Community Organizer career.
+- Travel saves the current lot state. The expansion data uses a v2 envelope
+  included in named saves, autosaves, and JSON exports; legacy saves still load.
+
 ## Follow-up ideas
 
-1. **Live-mode door test** — Sims walk through the new door in Live mode;
-   confirm no "Blocked doorway!" flag and the navmesh count changes.
-2. **Second room** — split Room 1 with an interior wall + door into
-   bedroom / living room; rooms then get separate moodlets.
-3. **Lots** — Restaurant / Mall / Park / Vet lots exist as presets; make the
-   Map travel actually switch the lot instead of only the Home lot being live.
+1. Add more family relationship types and shared household milestones.
+2. Add destination-specific activities to the existing Restaurant, Mall, Park,
+   and Vet locations.
+3. Connect room-purpose labels to the room moodlet system and add more room
+   goals, decorations, and rewards.
 
 ## Known quirks (do not "fix" without Kyle's tap)
 
